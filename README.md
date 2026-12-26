@@ -1,35 +1,56 @@
-# 👋 Hi, I'm Krishna Gupta  
+# Hi, I'm Krishna Gupta <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
 
-💻 **Engineering Student @ Sri Aurobindo Institute of Technology**  
-🚀 **MERN Stack Developer** | React Enthusiast | Backend Developer  
+**MERN Stack Developer** · Engineering Student at **Sri Aurobindo Institute of Technology**
 
-### 🔹 About Me  
-I’m passionate about **building scalable web applications** and enhancing user experiences. With a strong foundation in **MERN stack, JavaScript**, I enjoy solving complex problems and optimizing performance.  
+I build practical, scalable web applications with clean interfaces and reliable backend systems. My work focuses on JavaScript, React, Node.js, Express, MongoDB, and modern full-stack development practices.
 
-### 🔥 Projects  
-- **[Food Del](https://github.com/KrishGupta577/Food-Del)** – A **full-stack food ordering platform** with an **admin panel, order system, and secure payment gateway**, built using the **MERN stack**.
- 
-- **[Chatty](https://github.com/KrishGupta577/Chatty)** – A **real-time chat application** with **authentication, user management, and live messaging**, built using the **MERN stack** and **Socket.io** for seamless communication.
+- 📍 Indore, Madhya Pradesh, India
+- 🌐 [Portfolio](https://myself-krishna-gupta.vercel.app)
+- 💼 [LinkedIn](https://www.linkedin.com/in/krish-gupta-138b482a2)
+- 📧 [krishgupta577@gmail.com](mailto:krishgupta577@gmail.com)
 
-- **[Finance Tracker](https://github.com/KrishGupta577/Finance-Tracker)** – A **personal finance management tool** featuring **budget tracking, expense categorization, and insightful analytics**, built with the **MERN stack** and interactive charts using **Recharts**.
+## 🚀 Featured Projects
 
-- **[CodeSync](https://github.com/KrishGupta577/CodeCraft)** – A **collaborative code editor** with **real-time syncing, syntax highlighting, and version control**, built using the **MERN stack**, **Monaco Editor**, and **WebSockets**.
+| Project | Description | Stack |
+| --- | --- | --- |
+| [Food Del](https://github.com/KrishGupta577/Food-Del) | Full-stack food ordering platform with an admin panel, order management, and payment integration. | MERN |
+| [Chatty](https://github.com/KrishGupta577/Chatty) | Real-time chat application with authentication, user management, and live messaging. | MERN, Socket.io |
+| [Finance Tracker](https://github.com/KrishGupta577/Finance-Tracker) | Personal finance management tool for budgets, expenses, categorization, and analytics. | MERN, Recharts |
+| [CodeCraft](https://github.com/KrishGupta577/CodeCraft) | Collaborative code editor with real-time synchronization and syntax highlighting. | MERN, Monaco, WebSockets |
+| [TaskMaster](https://github.com/KrishGupta577/TaskMaster) | Task and team management platform with assignment and role-based collaboration features. | MERN |
+| [School Attendance Management](https://github.com/KrishGupta577/School-Attendance-Management) | School operations platform covering student records, attendance, and fee management. | MERN |
 
-- **[Task Master](https://github.com/KrishGupta577/TaskMaster)** – A **productivity and task management platform** for **creating, assigning, and tracking tasks**, built with the **MERN stack** and supporting **team collaboration and role-based access**.
+## 🛠️ Tech Stack
 
-- **[School Management System](https://github.com/KrishGupta577/School-Attendance-Management)** – A **comprehensive platform for managing school operations**, including **student records, attendance tracking, and fee management**, developed using the **MERN stack**.
- 
+**Languages**  
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-### 🛠️ Skills  
-- **Languages**: JavaScript
-- **Web Technologies**: MERN Stack, React, Node.js, Express.js, MongoDB  
-- **Tools**: Git, Database Management, Software Engineering  
+**Frontend**  
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### 📚 Interests  
-- **Reading**: Tech, fiction, and self-improvement books 📖  
-- **Badminton & Chess**: Strategy and competition 🏸♟️  
+**Backend & Database**  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-### 📫 Connect with Me  
-🌐 Portfolio: [myself-Krishna-Gupta](https://myself-krishna-gupta.vercel.app/)
-📩 Email: [krishgupta577@gmail.com](mailto:krishgupta577@gmail.com)  
-🔗 LinkedIn: [krish-gupta-138b482a2](https://www.linkedin.com/in/krish-gupta-138b482a2/)  
+**Tools**  
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=KrishGupta577&show_icons=true&theme=transparent" alt="Krishna Gupta's GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KrishGupta577&layout=compact&theme=transparent" alt="Top languages">
+</p>
+
+## 🤝 Connect
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://myself-krishna-gupta.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krish-gupta-138b482a2)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:krishgupta577@gmail.com)
