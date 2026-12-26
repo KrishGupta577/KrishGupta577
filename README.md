@@ -13,10 +13,10 @@ I build practical web applications with clean interfaces and reliable backend sy
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [CodeBlaze](https://github.com/KrishGupta577/CodeBlaze-) · [Live demo](https://code-blaze.vercel.app) | Collaborative code editor with syntax highlighting and real-time collaboration. | Next.js, TypeScript, Convex, Monaco |
+| [CodeBlaze](https://github.com/KrishGupta577/CodeBlaze-) | Collaborative code editor with syntax highlighting and real-time collaboration. | Next.js, TypeScript, Convex, Monaco |
 | [Food Del](https://github.com/KrishGupta577/Food-Del) | Food ordering platform with checkout, order tracking, and an admin panel. | React, Node.js, Express, MongoDB, Stripe |
-| [Finance Tracker](https://github.com/KrishGupta577/Finance-Tracker) · [Live demo](https://finance-tracker-sage-omega.vercel.app) | Track income and expenses with charts, reports, and custom categories. | React, Vite, Express, MongoDB, Recharts |
-| [TaskMaster](https://github.com/KrishGupta577/TaskMaster) · [Live demo](https://task-master-frontend-nine.vercel.app) | Task and team management application. | JavaScript, React, Node.js |
+| [Finance Tracker](https://github.com/KrishGupta577/Finance-Tracker) | Track income and expenses with charts, reports, and custom categories. | React, Vite, Express, MongoDB, Recharts |
+| [TaskMaster](https://github.com/KrishGupta577/TaskMaster) | Task and team management application. | JavaScript, React, Node.js |
 
 ## 🛠️ Tech Stack
 
@@ -31,7 +31,7 @@ I build practical web applications with clean interfaces and reliable backend sy
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 **Backend & Database**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodejs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
